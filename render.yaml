@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: telegram-cases-bot
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: BOT_TOKEN
+        sync: false
+      - key: ADMIN_USERNAME
+        sync: false
+      - key: ADMIN_PASSWORD
+        sync: false
+      - key: DATABASE_PATH
+        value: /app/data/app.db
+      - key: PUBLIC_BASE_URL
+        sync: false
+      - key: WEBHOOK_SECRET
+        sync: false
+      - key: TON_WALLET_ADDRESS
+        sync: false
+      - key: TON_PAYMENT_COMMENT_PREFIX
+        value: casebot

@@ -1,0 +1,23 @@
+[project]
+name = "telegram-cases-bot"
+version = "0.1.0"
+description = "Telegram cases bot with Stars, TON payment requests, rewards, and admin panel."
+requires-python = ">=3.11"
+dependencies = [
+    "aiogram>=3.27,<4",
+    "fastapi>=0.115,<1",
+    "uvicorn[standard]>=0.30,<1",
+    "jinja2>=3.1,<4",
+    "python-multipart>=0.0.9,<1",
+    "python-dotenv>=1.0,<2",
+    "pydantic-settings>=2.4,<3",
+]
+
+[project.optional-dependencies]
+dev = [
+    "ruff>=0.6,<1",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"

@@ -1,0 +1,29 @@
+Render setup for DropTwo
+
+Use this project as a Docker Web Service or Render Blueprint.
+
+Build / start:
+Render can use the included Dockerfile.
+
+Manual start command:
+uvicorn app.main:app --host 0.0.0.0 --port $PORT
+
+Environment variables:
+BOT_TOKEN=your_new_bot_token
+ADMIN_USERNAME=admin
+ADMIN_PASSWORD=change-this-password
+DATABASE_PATH=/app/data/app.db
+PUBLIC_BASE_URL=https://your-render-service.onrender.com
+WEBHOOK_SECRET=make-a-long-random-secret
+TON_WALLET_ADDRESS=UQCZ0OcTMySCgQcWXQsldLtrSAWCQGLkeRweyKa3Vo3B9FmB
+TON_PAYMENT_COMMENT_PREFIX=casebot
+
+After Render gives the real service URL, replace PUBLIC_BASE_URL with that URL.
+
+URLs:
+- Admin site: https://your-render-service.onrender.com/
+- Mini App: https://your-render-service.onrender.com/app
+- Health check: https://your-render-service.onrender.com/health
+
+Important:
+Change the Render account password and the admin password before sharing the bot.
